@@ -31,10 +31,15 @@ export default function HomeCompeteSection() {
           <h2 class="mb-3 max-w-100 section-heading transition-vertical-fade">
             NFTL
             <br />
-            <span class="font-default font-normal text-highlight-purple">GOVERN TOGETHER</span>
+            <span class="font-default font-normal text-highlight-purple">HISTORICAL DESIGN</span>
           </h2>
           <p class="my-0 py-1 md:py-3 section-description transition-vertical-fade">
-            Compete, earn, and help govern the future of the Nifty League ecosystem.
+            NFTL was designed for governance and game features. These descriptions record the
+            project's history; see{' '}
+            <a class="underline" href="/project-status">
+              Project Status
+            </a>{' '}
+            for current operations.
           </p>
           <ThemeButtonGroup
             class="md:justify-start"

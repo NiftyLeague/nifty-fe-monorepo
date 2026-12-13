@@ -171,9 +171,9 @@ test('marketing pages use the highlight purple accent for their key labels', asy
     { path: '/degens', selector: 'h2', text: 'FIRST CLASS CITIZENS' },
     { path: '/community', selector: 'h4', text: 'Nifty League' },
     { path: '/community', selector: 'h4', text: 'Discord' },
-    { path: '/compete-and-earn', selector: 'h2', text: 'HOW IT WORKS' },
+    { path: '/compete-and-earn', selector: 'h2', text: 'HISTORICAL DESIGN' },
     { path: '/careers', selector: 'h3', text: 'JOIN NIFTY LEAGUE' },
-    { path: '/team', selector: 'h1', text: 'NIFTY DAO' },
+    { path: '/team', selector: 'h1', text: 'NIFTY LEAGUE TEAM' },
   ]
 
   for (const { path, selector, text } of accents) {
@@ -313,7 +313,7 @@ test('roadmap reflects the updated milestone phases and outcomes', async ({ page
   ).toHaveAttribute('style', /top:\s*90px/)
 })
 
-test('Compete & Earn keeps the token section first and the governance section last', async ({
+test('NFTL keeps the token section first and the historical design section last', async ({
   page,
 }) => {
   await page.goto('/compete-and-earn')
@@ -347,12 +347,13 @@ test('Compete & Earn keeps the token section first and the governance section la
   ).map((heading) => heading.replace(/\s+/g, ' ').trim())
 
   expect(headings[0]?.trim()).toBe('NFTL TOKEN')
-  expect(headings.at(-1)).toContain('GOVERN TOGETHER')
+  expect(headings.at(-1)).toContain('HISTORICAL DESIGN')
   expect(headings.indexOf('GAME MODES')).toBeLessThan(headings.length - 1)
   await expect(
-    page.getByText('Compete, earn, and help govern the future of the Nifty League ecosystem.', {
-      exact: true,
-    })
+    page.getByText(
+      "NFTL was designed for governance and game features. These descriptions record the project's history; see Project Status for current operations.",
+      { exact: true }
+    )
   ).toHaveCount(1)
   await expect(page.getByRole('heading', { name: /SMASHERS/ })).toHaveCount(0)
 })
@@ -381,15 +382,15 @@ test('mobile Compete & Earn loads the video once it nears the viewport', async (
   test.skip(testInfo.project.name !== 'mobile', 'the video shell regression is mobile-specific')
   await page.goto('/compete-and-earn')
 
-  // The video sits inside the first viewport on the compact layout, so the
-  // facade swaps from the status skeleton to the player without scrolling.
-  // The swap must happen through hydration only: the initial document ships
-  // the skeleton, never the third-party iframe.
+  // The current project-status notice puts the video below the first viewport.
+  // It must stay deferred until its real placeholder is scrolled into view.
   const video = page.locator('iframe[src*="wv_fI1PPBi0"]')
+  const placeholder = page.getByRole('status', { name: 'Loading Nifty League Compete & Earn' })
+  await expect(video).toHaveCount(0)
+  await expect(placeholder).toBeAttached()
+  await placeholder.scrollIntoViewIfNeeded()
   await expect(video).toBeVisible()
-  await expect(
-    page.getByRole('status', { name: 'Loading Nifty League Compete & Earn' })
-  ).toHaveCount(0)
+  await expect(placeholder).toHaveCount(0)
 })
 
 test('mobile home keeps the historical intro background focal point', async ({
