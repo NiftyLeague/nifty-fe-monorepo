@@ -61,7 +61,9 @@ describe('published legal records', () => {
     )
     expect(sheet.scope).toContain('same token')
     expect(archive.scope).toContain('no grant to all archive members')
-    expect(legalDocuments['degen-media'].html).toContain('character-specific layered or editable source')
+    expect(legalDocuments['degen-media'].html).toContain(
+      'character-specific layered or editable source'
+    )
     expect(schedule.transfer).toContain('end on transfer')
   })
 
@@ -69,8 +71,9 @@ describe('published legal records', () => {
     const original = JSON.parse(read('assets/legal/1.0/manifest.json'))
     expect(original.version).toBe('1.0')
     expect(
-      original.artifacts.find((artifact: { path: string }) => artifact.path === 'shared-assets.json')
-        .sha256
+      original.artifacts.find(
+        (artifact: { path: string }) => artifact.path === 'shared-assets.json'
+      ).sha256
     ).toBe(createHash('sha256').update(read('assets/legal/1.0/shared-assets.json')).digest('hex'))
   })
 
