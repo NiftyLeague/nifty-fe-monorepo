@@ -33,8 +33,15 @@ const isIntentionalVariantPair = (paths: string[]) => {
   return hasGalleryCopy && hasCuratedCopy
 }
 
+// Legal archives preserve exact bytes across releases; /terms.txt remains a
+// backward-compatible endpoint. Their hashes are checked by legal-publication.test.ts.
+const isLegalArchiveCopy = (paths: string[]) =>
+  paths.every(
+    (path) => path === 'assets/terms.txt' || /^assets\/legal\/\d+\.\d+(?:\.\d+)?\//.test(path)
+  )
+
 describe('shared asset reuse', () => {
-  it('stores duplicate asset content only as the registered DEGEN variants', () => {
+  it('stores duplicate asset content only as registered variants or legal archives', () => {
     const byHash = new Map<string, string[]>()
     for (const file of collectFiles(ASSETS_ROOT)) {
       const digest = createHash('sha256').update(readFileSync(file)).digest('hex')
@@ -42,12 +49,15 @@ describe('shared asset reuse', () => {
     }
 
     const unregistered = [...byHash.values()]
-      .filter((paths) => paths.length > 1 && !isIntentionalVariantPair(paths))
+      .filter(
+        (paths) =>
+          paths.length > 1 && !isIntentionalVariantPair(paths) && !isLegalArchiveCopy(paths)
+      )
       .map((paths) => paths.join(' == '))
 
     expect(
       unregistered,
-      'Duplicate asset content must be an intentional variant pair (degens/nfts against degens/team or degens/grails), or the file should be referenced instead of copied'
+      'Duplicate content must be an intentional DEGEN variant pair or a versioned legal archive; otherwise reference the original file'
     ).toEqual([])
   }, 15_000)
 

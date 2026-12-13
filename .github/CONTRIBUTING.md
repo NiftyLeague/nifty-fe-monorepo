@@ -1,5 +1,9 @@
 # Contributing
 
+## Ownership and licensing
+
+Read [LICENSING.md](../LICENSING.md) before contributing. Contributors retain their original copyright. Identified platform contributions use Apache-2.0; an independently authored game uses its explicit game record and publishing agreement. Identify reused code and asset permissions. A repository-access invitation is not a copyright assignment or an asset license.
+
 <!-- code-foundry-managed: config-aware-policy -->
 
 This guide is the operating contract for humans and automation contributing to this repository.

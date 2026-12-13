@@ -311,3 +311,15 @@ printf '%s' "$VALUE" | bunx wrangler secret put KEY
 ```
 
 > Never commit `.env.local` — it is gitignored.
+
+## Licensing and community games
+
+Nifty League-owned code uses Apache 2.0. Creators retain their original copyright;
+company artwork, DEGEN media, trademarks, and third-party components have
+explicitly separate records. Read [LICENSING.md](LICENSING.md) and the public
+[Licenses & Creator Rights page](https://niftyleague.com/licenses).
+
+Canonical legal content lives in `packages/legal`. After an approved change,
+run `bun run legal:generate`; `bun run legal:check` verifies the website/app/docs
+copies, versioned downloads, and pinned DEGEN license. Existing acceptance flags
+do not accept a new version automatically.

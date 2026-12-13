@@ -1,3 +1,4 @@
+// Adapted from PlayFab NodeSDK typings. See ../LICENSE and ../README.md.
 declare namespace PlayFabModule {
   export interface IPlayFab {
     sdk_version: string

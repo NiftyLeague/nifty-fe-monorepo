@@ -47,7 +47,7 @@ function collectImportNames(dir: string): Set<string> {
       const full = join(d, entry)
       if (statSync(full).isDirectory()) {
         walk(full)
-      } else if (/\.(ts|tsx|js|jsx|mjs|cjs)$/.test(entry)) {
+      } else if (/\.(ts|tsx|js|jsx|mjs|cjs|astro)$/.test(entry)) {
         const src = readFileSync(full, 'utf8')
         for (const m of src.matchAll(/from\s+['"]([^'"]+)['"]/g)) out.add(m[1])
         for (const m of src.matchAll(/import\s+['"]([^'"]+)['"]/g)) out.add(m[1])
@@ -167,6 +167,8 @@ const VIRTUAL_AND_TEST_MODULES = new Set([
   '@nomicfoundation/hardhat-ethers',
   'astro:assets',
   'astro:content',
+  'astro:transitions',
+  'virtual:starlight',
   'bun:test',
 ])
 

@@ -54,15 +54,26 @@ const COLUMNS = [
 				href: 'https://etherscan.io/token/0x986aea67C7d6A15036e18678065eb663Fc5BE883',
 			},
 			{
-				label: 'NiftyMarketplace (Comics & Items) NFT Contract',
+				label: 'NiftyMarketplace NFT Contract (Immutable zkEVM mainnet)',
 				href: 'https://explorer.immutable.com/address/0x6b66d473907a715aa573e44031355b34e77bb6de',
 			},
 		],
 	},
 ];
+
+const LEGAL_LINKS = [
+	{ label: 'Terms', href: 'https://niftyleague.com/terms-of-service' },
+	{ label: 'Privacy', href: 'https://niftyleague.com/privacy-policy' },
+	{ label: 'Licenses & Creator Rights', href: 'https://niftyleague.com/licenses' },
+	{ label: 'Creator Publishing', href: 'https://niftyleague.com/licenses/community-games' },
+	{ label: 'Project Status', href: 'https://niftyleague.com/project-status' },
+];
 ---
 
 <nl-footer>
+	<nav aria-label="Legal and licensing documents" class="legal-links">
+		{LEGAL_LINKS.map(({ label, href }) => <a href={href}>{label}</a>)}
+	</nav>
 	<div class="footer-columns">
 		{
 			COLUMNS.map(({ title, links }) => (
@@ -93,3 +104,24 @@ const COLUMNS = [
 		}
 	</div>
 </nl-footer>
+
+<style>
+	nl-footer {
+		display: block;
+	}
+	.legal-links {
+		display: flex;
+		flex-wrap: wrap;
+		justify-content: center;
+		gap: 0.5rem 1.5rem;
+		margin-bottom: 1.5rem;
+	}
+	@media (max-width: 996px) {
+		.footer-columns {
+			display: none;
+		}
+		.legal-links {
+			margin-bottom: 0;
+		}
+	}
+</style>

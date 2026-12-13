@@ -1,5 +1,6 @@
 ---
 import Marketing from '@/layouts/Marketing.astro'
+import ProjectStatusNotice from '@/components/ProjectStatusNotice.astro'
 import OptimizedImage from '@nl/ui/custom/optimized-image'
 import RoadmapTimeline from '@/components/RoadmapTimeline'
 import roadmapStyles from '@/components/RoadmapTimeline/index.module.css'
@@ -17,6 +18,7 @@ const metadata = {
 ---
 <Marketing metadata={metadata} rootClass="roadmap-pg" canonical="/roadmap">
   <div class={roadmapStyles.roadmap_pg}>
+    <div class="container pt-24"><ProjectStatusNotice /></div>
     <div class={roadmapStyles.stars}>
       <div class={roadmapStyles.stars2}>
         <div class={satoshiStyles.satoshiMove}>

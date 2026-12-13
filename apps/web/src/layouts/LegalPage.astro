@@ -1,0 +1,30 @@
+---
+import { legalDocuments, type LegalDocumentId } from '@nl/legal/documents'
+import '@nl/legal/styles.css'
+import Marketing from '@/layouts/Marketing.astro'
+
+interface Props {
+  id: LegalDocumentId
+}
+
+const document = legalDocuments[Astro.props.id]
+---
+
+<Marketing
+  metadata={{ title: document.title, description: `${document.title} for Nifty League's platform and community.` }}
+  rootClass="legal-pg"
+  canonical={document.route}
+>
+  <section class="container mx-auto max-w-5xl px-5 pt-30 pb-20">
+    <h1 class="mb-6 text-center">{document.title}</h1>
+    <nav class="legal-navigation" aria-label="Legal and licensing documents">
+      <a href="/terms-of-service">Terms</a>
+      <a href="/licenses">Licenses & creator rights</a>
+      <a href="/privacy-policy">Privacy</a>
+      <a href="/project-status">Project status</a>
+      <a href={document.download}>Download this version</a>
+    </nav>
+    <article data-legal-content set:html={document.html} />
+    <p class="mt-10 text-sm">Version {document.version} · Effective {document.effectiveDate}</p>
+  </section>
+</Marketing>

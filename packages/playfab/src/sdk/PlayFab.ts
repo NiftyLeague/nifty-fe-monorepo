@@ -1,4 +1,5 @@
 /// <reference path="./typings/PlayFab.d.ts" />
+// Adapted from PlayFab NodeSDK; Nifty League modifications. See LICENSE and README.md.
 
 import https from 'node:https'
 import type { PlayFabError, PlayFabResponse } from '../types'

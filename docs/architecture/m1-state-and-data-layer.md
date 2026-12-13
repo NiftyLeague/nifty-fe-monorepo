@@ -93,3 +93,7 @@ Compared with the M0 three-run build record, clean build median changed from 33,
 - Authentication verification/signing, rent/terminate/profile-update/purchase/download actions, transaction gas estimation, and on-chain writes remain commands rather than cached server state. Their local pending/error state is scoped to the initiating interaction.
 - Smashers PlayFab SWR, its single-consumer launcher version read, Web's single-consumer abortable claimable-NFTL read, wagmi query ownership, wallet providers, and component-local dialog state are explicit non-migrations, not unfinished M1 work. Adding a second state library or provider to those routes would add runtime and hydration cost without eliminating a duplicate owner.
 - Production field INP/RUM is still unmeasured as recorded by M0. M1 claims request/cache ownership and regression coverage, not field-performance improvement.
+
+## Terms acceptance migration (2026-12-13)
+
+The legal-policy implementation replaces the unversioned agreement flag with `nl-terms-acceptance`, a browser-local receipt containing the legal version, SHA-256 of the accepted terms, and acceptance timestamp. Old acceptance is not migrated to new terms. The receipt is not an account signature, consent to optional analytics, or an NFT/code license. Auth token, nonce, UUID, and user ID storage are unchanged.

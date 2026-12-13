@@ -1,0 +1,159 @@
+import { createHash } from 'node:crypto'
+import { readFile, mkdir, writeFile } from 'node:fs/promises'
+import { dirname, resolve } from 'node:path'
+import { fileURLToPath } from 'node:url'
+
+const root = resolve(dirname(fileURLToPath(import.meta.url)), '..')
+const packageRoot = resolve(root, 'packages/legal')
+const checkOnly = process.argv.includes('--check')
+const manifest = JSON.parse(await readFile(resolve(packageRoot, 'manifest.json'), 'utf8'))
+const outputs = new Map()
+const sha256 = (value) => createHash('sha256').update(value).digest('hex')
+const versionRoot = `assets/legal/${manifest.version}`
+const documents = {}
+const documentMetadata = {}
+const canonicalLinks = (source) => source.replace(/(\]\()\/(?!\/)/g, '$1https://niftyleague.com/')
+
+if (!/^\d+\.\d+(?:\.\d+)?$/.test(manifest.version)) throw new Error('Invalid legal version')
+if (manifest.entity.name !== 'Nifty League Inc.') throw new Error('Unexpected legal entity')
+if (!/^\d{4}-\d{2}-\d{2}$/.test(manifest.effectiveDate)) throw new Error('Invalid effective date')
+
+for (const document of manifest.documents) {
+  const source = await readFile(resolve(packageRoot, document.file), 'utf8')
+  if (/\[CONFIRM\]|\b(?:AMA|AMM) LLC\b/.test(source)) {
+    throw new Error(`Unresolved or obsolete legal content: ${document.id}`)
+  }
+  if (!document.route.startsWith('/') || !/^[a-z-]+$/.test(document.id)) {
+    throw new Error(`Invalid legal document identity: ${document.id}`)
+  }
+  const metadata = {
+    title: document.title,
+    route: document.route,
+    url: `https://niftyleague.com${document.route}`,
+    download: `https://niftyleague.com/legal/${manifest.version}/${document.id}.md`,
+    version: manifest.version,
+    effectiveDate: manifest.effectiveDate,
+    sha256: sha256(source),
+  }
+  documentMetadata[document.id] = metadata
+  // Markdown is authored in this repository. It is never user-supplied HTML.
+  documents[document.id] = {
+    ...metadata,
+    html: Bun.markdown.html(canonicalLinks(source).replace(/^# [^\n]+\n+/, '')),
+  }
+  outputs.set(`${versionRoot}/${document.id}.md`, source)
+  if (document.id === 'terms') outputs.set('assets/terms.txt', source)
+  const docsPages = {
+    'degen-media': ['overview/nfts/ip-rights', 'IP Rights'],
+    licenses: ['guides/build-with-nifty-league', 'Build with Nifty League'],
+    'community-games': ['guides/community-games', 'Community Game Publishing'],
+  }
+  if (docsPages[document.id]) {
+    const [slug, title] = docsPages[document.id]
+    outputs.set(
+      `apps/docs/src/content/docs/${slug}.md`,
+      `---\ntitle: ${title}\nhideTitle: true\n---\n\n<!-- Generated from packages/legal; edit the canonical source. -->\n\n${canonicalLinks(source)}`
+    )
+  }
+}
+
+if (!documents.terms || !documents.licenses) throw new Error('Missing terms or licensing document')
+
+const artifacts = [
+  ['LICENSE', 'Apache-2.0.txt'],
+  ['packages/ui/THIRD_PARTY_NOTICES.md', 'third-party/ui-notices.md'],
+  ['packages/playfab/src/sdk/LICENSE', 'third-party/playfab-apache.txt'],
+  ...['IBM-Plex-Sans', 'Lilita-One', 'Press-Start-2P', 'Roboto-Mono'].map((font) => [
+    `packages/ui/src/lib/fonts/assets/licenses/${font}-OFL.txt`,
+    `third-party/fonts/${font}-OFL.txt`,
+  ]),
+  [`packages/legal/${manifest.registers.sharedAssets}`, 'shared-assets.json'],
+  [`packages/legal/${manifest.registers.degenMedia}`, 'degen-media.json'],
+  [`packages/legal/${manifest.licenses.degen.archivedFile}`, 'CBE-COMMERCIAL-NO-HATE.pdf'],
+]
+
+const artifactRecords = []
+for (const [source, destination] of artifacts) {
+  const bytes = await readFile(resolve(root, source))
+  const digest = sha256(bytes)
+  if (destination === 'CBE-COMMERCIAL-NO-HATE.pdf' && digest !== manifest.licenses.degen.sha256) {
+    throw new Error('Archived DEGEN license does not match the pinned immutable text')
+  }
+  outputs.set(`${versionRoot}/${destination}`, bytes)
+  artifactRecords.push({ path: destination, sha256: digest, bytes: bytes.length })
+}
+
+const publicManifest = {
+  ...manifest,
+  licenses: {
+    ...manifest.licenses,
+    degen: {
+      ...manifest.licenses.degen,
+      archivedFile: `https://niftyleague.com/legal/${manifest.version}/CBE-COMMERCIAL-NO-HATE.pdf`,
+    },
+  },
+  registers: Object.fromEntries(
+    Object.entries(manifest.registers).map(([key, path]) => [
+      key,
+      `https://niftyleague.com/legal/${manifest.version}/${path.split('/').at(-1)}`,
+    ])
+  ),
+  documents: Object.entries(documentMetadata).map(([id, record]) => ({ id, ...record })),
+  artifacts: artifactRecords,
+}
+outputs.set(`${versionRoot}/manifest.json`, `${JSON.stringify(publicManifest, null, 2)}\n`)
+outputs.set(
+  'assets/legal/current.json',
+  `${JSON.stringify(
+    {
+      version: manifest.version,
+      effectiveDate: manifest.effectiveDate,
+      manifest: `/legal/${manifest.version}/manifest.json`,
+    },
+    null,
+    2
+  )}\n`
+)
+
+const preamble =
+  '// Generated by scripts/generate-legal.mjs. Edit packages/legal/content and manifest instead.\n'
+outputs.set(
+  'packages/legal/src/generated/metadata.ts',
+  `${preamble}
+export const LEGAL_VERSION = ${JSON.stringify(manifest.version)}
+export const LEGAL_EFFECTIVE_DATE = ${JSON.stringify(manifest.effectiveDate)}
+export const TERMS_SHA256 = ${JSON.stringify(documentMetadata.terms.sha256)}
+export const legalDocuments = ${JSON.stringify(documentMetadata, null, 2)} as const
+export type LegalDocumentId = keyof typeof legalDocuments
+`
+)
+outputs.set(
+  'packages/legal/src/generated/documents.ts',
+  `${preamble}
+export const legalDocuments = ${JSON.stringify(documents, null, 2)} as const
+export type LegalDocumentId = keyof typeof legalDocuments
+`
+)
+
+const stale = []
+for (const [relativePath, content] of outputs) {
+  const destination = resolve(root, relativePath)
+  if (checkOnly) {
+    const actual = await readFile(destination).catch(() => undefined)
+    const expected = Buffer.isBuffer(content) ? content : Buffer.from(content)
+    if (!actual?.equals(expected)) stale.push(relativePath)
+  } else {
+    await mkdir(dirname(destination), { recursive: true })
+    await writeFile(destination, content)
+  }
+}
+if (stale.length) {
+  console.error(
+    `Legal publication files are stale. Run bun run legal:generate:\n${stale.join('\n')}`
+  )
+  process.exitCode = 1
+} else {
+  console.log(
+    `${checkOnly ? 'Verified' : 'Generated'} ${outputs.size} legal publication files for version ${manifest.version}.`
+  )
+}

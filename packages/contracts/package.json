@@ -2,7 +2,7 @@
   "name": "@nl/contracts",
   "version": "1.0.1",
   "private": true,
-  "license": "GPL-3.0-only",
+  "license": "Apache-2.0",
   "type": "module",
   "exports": {
     "./deployments/*": "./src/deployments/*.ts"

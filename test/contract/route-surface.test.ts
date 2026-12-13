@@ -305,7 +305,7 @@ const staticLegalPages = [
   'apps/web/src/pages/privacy-policy.astro',
   'apps/web/src/pages/disclaimer.astro',
 ]
-const webDefinitions = 'apps/web/src/components/Definitions.tsx'
+const webLegalLayout = 'apps/web/src/layouts/LegalPage.astro'
 const smashersHomePage = 'apps/smashers/src/pages/index.astro'
 const webDeferredHomeMedia = 'apps/web/src/components/DeferredHomeMedia.tsx'
 const webDeferredTeamSections = 'apps/web/src/components/DeferredTeamSections.tsx'
@@ -359,7 +359,14 @@ describe('external route surface contract', () => {
           if (app === 'web') {
             // Each Astro marketing page must own its shell through the shared
             // Marketing layout so navigation, footer, and meta stay uniform.
-            expect(readFileSync(path, 'utf8')).toContain('layouts/Marketing.astro')
+            const source = readFileSync(path, 'utf8')
+            if (source.includes('layouts/LegalPage.astro')) {
+              expect(readFileSync('apps/web/src/layouts/LegalPage.astro', 'utf8')).toContain(
+                'layouts/Marketing.astro'
+              )
+            } else {
+              expect(source).toContain('layouts/Marketing.astro')
+            }
           }
         })
       }
@@ -2432,8 +2439,8 @@ describe('static legal route performance contract', () => {
     })
   }
 
-  it('keeps the shared legal definitions fragment free of client-only animation code', () => {
-    const source = readFileSync(join(process.cwd(), webDefinitions), 'utf8')
+  it('keeps the shared legal layout free of client-only animation code', () => {
+    const source = readFileSync(join(process.cwd(), webLegalLayout), 'utf8')
 
     expect(source).not.toContain("from 'react'")
     expect(source).not.toContain('AnimatedWrapper')

@@ -1,0 +1,66 @@
+[data-legal-content] {
+  line-height: 1.7;
+  overflow-wrap: anywhere;
+}
+
+[data-legal-content] :is(h2, h3, h4) {
+  line-height: 1.3;
+  margin-block: 2rem 0.8rem;
+  font-weight: 700;
+}
+
+[data-legal-content] h2 {
+  font-size: 1.45rem;
+}
+[data-legal-content] h3 {
+  font-size: 1.2rem;
+}
+[data-legal-content] :is(p, ul, ol, table, blockquote) {
+  margin-block: 1rem;
+}
+[data-legal-content] :is(ul, ol) {
+  padding-inline-start: 1.5rem;
+}
+[data-legal-content] ul {
+  list-style-type: disc;
+}
+[data-legal-content] ol {
+  list-style-type: decimal;
+}
+[data-legal-content] li {
+  margin-block: 0.45rem;
+}
+[data-legal-content] a {
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+[data-legal-content] table {
+  display: block;
+  max-width: 100%;
+  overflow-x: auto;
+  border-collapse: collapse;
+}
+[data-legal-content] :is(th, td) {
+  padding: 0.7rem;
+  border: 1px solid currentColor;
+  text-align: start;
+  vertical-align: top;
+}
+[data-legal-content] blockquote {
+  padding-inline-start: 1rem;
+  border-inline-start: 3px solid currentColor;
+}
+[data-legal-content] code {
+  font-size: 0.9em;
+}
+
+.legal-navigation {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem 1.25rem;
+  margin-block: 1.5rem;
+}
+.legal-navigation a {
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}

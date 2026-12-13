@@ -1,7 +1,14 @@
 {
   "$schema": "https://v2-10-9.turborepo.dev/schema.json",
   "ui": "tui",
-  "globalDependencies": [".env"],
+  "globalDependencies": [
+    ".env",
+    "packages/legal/content/**",
+    "packages/legal/manifest.json",
+    "packages/legal/registers/**",
+    "packages/legal/src/**",
+    "scripts/generate-legal.mjs"
+  ],
   "globalEnv": ["CI", "VITE_DEPLOY_ENV"],
   "tasks": {
     "build": {
@@ -234,7 +241,8 @@
         "dist/icons/**",
         "dist/favicon/**",
         "dist/scripts/**",
-        "dist/terms.txt"
+        "dist/terms.txt",
+        "dist/legal/**"
       ]
     },
     "app#cf:build": {
@@ -248,7 +256,8 @@
         ".output/public/icons/**",
         ".output/public/favicon/**",
         ".output/public/scripts/**",
-        ".output/public/terms.txt"
+        ".output/public/terms.txt",
+        ".output/public/legal/**"
       ]
     },
     "smashers#cf:build": {
@@ -279,7 +288,8 @@
         "dist/client/icons/**",
         "dist/client/favicon/**",
         "dist/client/scripts/**",
-        "dist/client/terms.txt"
+        "dist/client/terms.txt",
+        "dist/client/legal/**"
       ]
     },
     "docs#cf:build": {
@@ -292,7 +302,8 @@
         "dist/icons/**",
         "dist/favicon/**",
         "dist/scripts/**",
-        "dist/terms.txt"
+        "dist/terms.txt",
+        "dist/legal/**"
       ]
     }
   }

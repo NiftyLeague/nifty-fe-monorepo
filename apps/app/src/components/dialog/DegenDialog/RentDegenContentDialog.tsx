@@ -370,18 +370,19 @@ const RentDegenContentDialog = (props: RentDegenContentDialogProps) => {
                             <Checkbox
                               checked={agreement()}
                               onCheckedChange={(checked) =>
-                                setAgreementAccepted(checked ? 'ACCEPTED' : 'FALSE')
+                                setAgreementAccepted(checked === true ? 'ACCEPTED' : 'FALSE')
                               }
                               class={styles.inputCheck}
                             />
                             <span class="text-xs text-muted-foreground">
-                              I have read the{' '}
-                              <span
+                              I agree to the{' '}
+                              <button
+                                type="button"
                                 class="mx-1 no-underline font-bold text-purple cursor-pointer hover:underline"
                                 onClick={openTOSDialog}
                               >
                                 terms &amp; conditions
-                              </span>{' '}
+                              </button>{' '}
                               regarding rentals
                             </span>
                           </div>

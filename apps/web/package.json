@@ -2,9 +2,10 @@
   "name": "web",
   "version": "2.3.0",
   "private": true,
+  "license": "Apache-2.0",
   "type": "module",
   "scripts": {
-    "build": "bun scripts/prepare-images.mjs && astro build && bun scripts/finalize-static.mjs && bun scripts/check-static.mjs",
+    "build": "bun ../../scripts/generate-legal.mjs --check && bun scripts/prepare-images.mjs && astro build && bun scripts/finalize-static.mjs && bun scripts/check-static.mjs",
     "clean": "rm -rf node_modules .turbo .astro .web-images .worker-build dist",
     "cloudflare:build": "bun run build && cf-wrangler build && cf deploy --prebuilt --dry-run",
     "cloudflare:upload": "cf previews deploy",
@@ -20,13 +21,14 @@
     "test:e2e": "bun run build && playwright test",
     "test:routes": "node --test checks/routes.node.mjs",
     "test:watch": "bun test --watch",
-    "type-check": "bun scripts/prepare-images.mjs --metadata-only && astro sync && bun check && astro check",
+    "type-check": "bun ../../scripts/generate-legal.mjs --check && bun scripts/prepare-images.mjs --metadata-only && astro sync && bun check && astro check",
     "build:cloudflare": "bun run build",
     "deploy": "bun run build:cloudflare && cf-wrangler build && cf deploy --prebuilt"
   },
   "dependencies": {
     "@astrojs/solid-js": "^7.1.6",
     "@google/model-viewer": "^4.4.0",
+    "@nl/legal": "workspace:*",
     "@nl/ui": "workspace:*",
     "@sentry/browser": "^11.17.0",
     "astro": "^7.4.13",

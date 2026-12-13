@@ -7,6 +7,8 @@ hideTitle: true
 
 # DAO Guidelines
 
+> **Historical governance documentation.** DAO operations are not currently maintained as an active governance program. See [current project status](https://niftyleague.com/project-status). This page does not promise current funding, voting activity, rewards, or development. Deployed contracts and existing valid agreements retain their own effect.
+
 ### 1. **Mission Statement**
 
 Our mission is to create an open & efficient path for indie studios to develop & publish groundbreaking games. We encourage developers to join us in their next game project to leverage our modular tools, engaging IP, and established gaming infrastructure. As a community-driven organization, we aim to foster innovation, transparency, and collaboration within the gaming ecosystem.
@@ -105,14 +107,9 @@ Our mission is to create an open & efficient path for indie studios to develop &
 
 ### 7. **Intellectual Property & Community Contributions**
 
-#### 7.1 **IP Protection**
+Creators retain the rights they hold in original contributions. New contributions to the maintained platform follow its Apache-2.0 contribution rules; independently published games have their own creator and license records. Participation alone does not assign a creator's copyright to the company or DAO.
 
-- All original content, assets, and code developed within the DAO or by community contributors are owned by the DAO and licensed under open-source or similar frameworks unless otherwise stated.
-- **Third-Party Partnerships:** When collaborating with external studios, appropriate licensing and IP agreements will be enforced to protect DAO interests.
-
-#### 7.2 **Contribution Guidelines**
-
-- Contributors retain rights to their work but grant the DAO a perpetual, irrevocable, and sublicensable license to use, modify, and distribute their contributions.
+The [Licensing and Creator Rights policy](https://niftyleague.com/licenses) and [Community Game Publishing Agreement](https://niftyleague.com/licenses/community-games) describe current submission choices. Earlier signed assignments and valid grants must be evaluated on their own terms; this clarification does not cancel them or alter on-chain governance powers.
 
 ---
 

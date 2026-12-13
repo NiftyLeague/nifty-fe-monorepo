@@ -31,6 +31,12 @@
     "apps/app/src/constants/leaderboards/*.json",
     "benchmarks/results/**",
     "packages/playfab/src/sdk/typings/**",
-    "pnpm-lock.yaml"
+    "pnpm-lock.yaml",
+    "packages/legal/src/generated/**",
+    "assets/legal/**",
+    "assets/terms.txt",
+    "apps/docs/src/content/docs/overview/nfts/ip-rights.md",
+    "apps/docs/src/content/docs/guides/build-with-nifty-league.md",
+    "apps/docs/src/content/docs/guides/community-games.md"
   ]
 }
