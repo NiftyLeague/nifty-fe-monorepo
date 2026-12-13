@@ -28,7 +28,7 @@
     },
     "apps/api": {
       "name": "api",
-      "version": "2.2.0",
+      "version": "2.3.0",
       "bin": {
         "minty": "commander.ts",
       },
@@ -69,7 +69,7 @@
     },
     "apps/app": {
       "name": "app",
-      "version": "2.5.0",
+      "version": "2.6.0",
       "dependencies": {
         "@nl/contracts": "workspace:*",
         "@nl/legal": "workspace:*",
@@ -106,7 +106,7 @@
     },
     "apps/docs": {
       "name": "docs",
-      "version": "2.4.0",
+      "version": "2.5.0",
       "dependencies": {
         "@astrojs/markdown-satteri": "^0.4.10",
         "@astrojs/solid-js": "^7.1.6",
@@ -131,7 +131,7 @@
     },
     "apps/smashers": {
       "name": "smashers",
-      "version": "2.3.1",
+      "version": "2.4.0",
       "dependencies": {
         "@astrojs/cloudflare": "14.4.9",
         "@astrojs/solid-js": "^7.1.6",
@@ -159,7 +159,7 @@
     },
     "apps/web": {
       "name": "web",
-      "version": "2.3.0",
+      "version": "2.4.0",
       "dependencies": {
         "@astrojs/solid-js": "^7.1.6",
         "@google/model-viewer": "^4.4.0",
@@ -200,25 +200,25 @@
     },
     "packages/astro-config": {
       "name": "@nl/astro-config",
-      "version": "1.1.0",
+      "version": "1.2.0",
     },
     "packages/contracts": {
       "name": "@nl/contracts",
-      "version": "1.0.1",
+      "version": "1.1.0",
       "devDependencies": {
         "@types/node": "^26.6.6",
       },
     },
     "packages/legal": {
       "name": "@nl/legal",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "devDependencies": {
         "@nl/typescript-config": "workspace:*",
       },
     },
     "packages/playfab": {
       "name": "@nl/playfab",
-      "version": "2.0.0",
+      "version": "2.1.0",
       "dependencies": {
         "@nl/ui": "workspace:*",
         "iron-session": "^9.1.1",
@@ -231,11 +231,11 @@
     },
     "packages/typescript-config": {
       "name": "@nl/typescript-config",
-      "version": "2.0.0",
+      "version": "2.1.0",
     },
     "packages/ui": {
       "name": "@nl/ui",
-      "version": "2.2.2",
+      "version": "2.3.0",
       "dependencies": {
         "@kobalte/core": "^0.13.14",
         "@modular-forms/solid": "^0.25.1",
