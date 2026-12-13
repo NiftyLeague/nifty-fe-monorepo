@@ -3,6 +3,7 @@
   "version": "2.2.0",
   "private": true,
   "description": "Nifty League Contracts API and webhook service",
+  "license": "Apache-2.0",
   "bin": {
     "minty": "commander.ts"
   },

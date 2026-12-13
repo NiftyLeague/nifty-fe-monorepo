@@ -1,4 +1,9 @@
-import { agreementStore, authTokenStore, nonceStore, uuidTokenStore } from '@/state/auth-storage'
+import {
+  getAgreementAccepted,
+  authTokenStore,
+  nonceStore,
+  uuidTokenStore,
+} from '@/state/auth-storage'
 
 /**
  * Selector hooks over the auth local-storage stores. Each field subscribes
@@ -8,4 +13,4 @@ import { agreementStore, authTokenStore, nonceStore, uuidTokenStore } from '@/st
 export const useAuthToken = () => authTokenStore.value
 export const useUUIDToken = () => uuidTokenStore.value
 export const useNonce = () => nonceStore.value
-export const useAgreementAccepted = () => agreementStore.value
+export const useAgreementAccepted = () => getAgreementAccepted

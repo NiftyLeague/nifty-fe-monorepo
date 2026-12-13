@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 1,
+  "version": "1.0",
+  "effectiveDate": "2026-12-13",
+  "entity": {
+    "name": "Nifty League Inc.",
+    "jurisdiction": "Delaware, United States",
+    "contactEmail": "team@niftyleague.com"
+  },
+  "documents": [
+    {
+      "id": "terms",
+      "title": "Website and Platform Terms",
+      "route": "/terms-of-service",
+      "file": "content/terms-of-service.md"
+    },
+    {
+      "id": "licenses",
+      "title": "Licensing and Creator Rights",
+      "route": "/licenses",
+      "file": "content/licensing.md"
+    },
+    {
+      "id": "degen-media",
+      "title": "DEGEN Media License and Schedule",
+      "route": "/licenses/degens",
+      "file": "content/degen-media.md"
+    },
+    {
+      "id": "shared-assets",
+      "title": "Shared Asset Register",
+      "route": "/licenses/shared-assets",
+      "file": "content/shared-assets.md"
+    },
+    {
+      "id": "trademarks",
+      "title": "Trademark and Attribution Policy",
+      "route": "/licenses/trademarks",
+      "file": "content/trademarks.md"
+    },
+    {
+      "id": "community-games",
+      "title": "Community Game Publishing Agreement",
+      "route": "/licenses/community-games",
+      "file": "content/community-game-publishing.md"
+    },
+    {
+      "id": "privacy",
+      "title": "Privacy Notice",
+      "route": "/privacy-policy",
+      "file": "content/privacy-policy.md"
+    },
+    {
+      "id": "disclaimer",
+      "title": "Digital Assets and Service Information",
+      "route": "/disclaimer",
+      "file": "content/disclaimer.md"
+    },
+    {
+      "id": "project-status",
+      "title": "Project Status",
+      "route": "/project-status",
+      "file": "content/project-status.md"
+    }
+  ],
+  "licenses": {
+    "apache": {
+      "id": "Apache-2.0",
+      "url": "https://www.apache.org/licenses/LICENSE-2.0",
+      "download": "/legal/1.0/Apache-2.0.txt"
+    },
+    "sharedArt": {
+      "id": "CC-BY-4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0/legalcode.en"
+    },
+    "degen": {
+      "id": "CBE-COMMERCIAL-NO-HATE",
+      "url": "https://arweave.net/zmc1WTspIhFyVY82bwfAIcIExLFH5lUcHHUN0wXg4W8/3",
+      "sha256": "49cc92982d033313a0631d69f8abe7458a23151c952cbd10ced4669783863f16",
+      "archivedFile": "licenses/CBE-COMMERCIAL-NO-HATE.pdf",
+      "download": "/legal/1.0/CBE-COMMERCIAL-NO-HATE.pdf"
+    }
+  },
+  "registers": {
+    "sharedAssets": "registers/shared-assets.json",
+    "degenMedia": "registers/degen-media.json"
+  },
+  "archive": {
+    "current": "/legal/1.0/manifest.json",
+    "priorSource": "https://github.com/NiftyLeague/nifty-fe-monorepo/tree/e58292058648da4d9e303fe749476356b05adc93",
+    "preserveEarlierGrants": true
+  }
+}

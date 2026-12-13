@@ -18,7 +18,23 @@ export function SocialsFooter(props: SocialsFooterProps) {
     <footer class={cx('deferred-footer my-10 px-5', props.classes?.footer)}>
       {props.children}
       <div class="flex flex-col gap-6">
-        <div class="flex items-center justify-center gap-6">
+        <div class="flex flex-wrap items-center justify-center gap-6">
+          <a
+            class={cx(linkClass, animateClass)}
+            href="https://niftyleague.com/licenses"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Licenses &amp; Creator Rights
+          </a>
+          <a
+            class={cx(linkClass, animateClass)}
+            href="https://niftyleague.com/licenses/community-games"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Creator Publishing
+          </a>
           <a
             class={cx(linkClass, animateClass)}
             href="https://niftyleague.com/terms-of-service"
@@ -42,6 +58,14 @@ export function SocialsFooter(props: SocialsFooterProps) {
             rel="noopener noreferrer"
           >
             Privacy Policy
+          </a>
+          <a
+            class={cx(linkClass, animateClass)}
+            href="https://niftyleague.com/project-status"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Project Status
           </a>
         </div>
 

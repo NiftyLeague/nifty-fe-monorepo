@@ -1,6 +1,7 @@
 {
   "name": "infra-turbo-cache",
   "private": true,
+  "license": "Apache-2.0",
   "type": "module",
   "scripts": {
     "deploy": "cf-wrangler build && cf deploy --prebuilt"

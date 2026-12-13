@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "version": "1.0",
+  "designationEffectiveDate": "2026-12-13",
+  "licensor": "Nifty League Inc.",
+  "collection": {
+    "name": "Nifty League DEGENs",
+    "chainId": 1,
+    "network": "Ethereum mainnet",
+    "contract": "0x986aea67c7d6a15036e18678065eb663fc5be883",
+    "eligibility": "Lawful ownership of an actual issued token in this collection; another contract or a file URL alone does not establish eligibility."
+  },
+  "license": {
+    "id": "CBE-COMMERCIAL-NO-HATE",
+    "url": "https://arweave.net/zmc1WTspIhFyVY82bwfAIcIExLFH5lUcHHUN0wXg4W8/3",
+    "sha256": "49cc92982d033313a0631d69f8abe7458a23151c952cbd10ced4669783863f16",
+    "archivedFile": "licenses/CBE-COMMERCIAL-NO-HATE.pdf",
+    "download": "/legal/1.0/CBE-COMMERCIAL-NO-HATE.pdf"
+  },
+  "historicalTreatment": "Prospective exact-form designation and additional-media clarification. Earlier category selection is documented, but this record does not assert an exact historical form or adoption date. Preserve earlier valid grants.",
+  "formats": [
+    {
+      "id": "official-2d",
+      "kind": "2d-image",
+      "urlPattern": "https://cdn.niftyleague.com/degens/images/bg/md/{tokenId}.webp",
+      "scope": "Official assembled 2D character representation linked to the same collection token."
+    },
+    {
+      "id": "official-run-cycle",
+      "kind": "assembled-sprite",
+      "urlPattern": "https://cdn.niftyleague.com/degens/animated/retro/{tokenId}.webp",
+      "scope": "Official assembled run-cycle sprite supplied for the same collection token, where available."
+    },
+    {
+      "id": "official-3d",
+      "kind": "3d-counterpart",
+      "urlPattern": "https://cdn.niftyleague.com/degens/boxed/{tokenId}.glb",
+      "scope": "Company-owned character geometry, character textures, rig, and included animations supplied as that token's designated counterpart. No separate right to company branding or unrelated packaging marks."
+    }
+  ],
+  "sourceEvidence": [
+    {
+      "path": "apps/web/src/constants/degen-assets.ts",
+      "commit": "e58292058648da4d9e303fe749476356b05adc93"
+    },
+    {
+      "path": "apps/web/src/runtime/GltfClient.tsx",
+      "commit": "e58292058648da4d9e303fe749476356b05adc93"
+    },
+    {
+      "path": "apps/web/src/app/(special-routes)/gltf/[tokenId]/components/ModelView.tsx",
+      "commit": "e58292058648da4d9e303fe749476356b05adc93"
+    },
+    {
+      "path": "apps/api/src/constants/metadata/degens.ts",
+      "commit": "e58292058648da4d9e303fe749476356b05adc93"
+    }
+  ],
+  "fileVersionRecording": "For a distributed game, record the actual token identifier, downloaded source URL, file SHA-256, retrieval date, and included component notices. URL patterns are scope identifiers, not per-file hashes or a promise that every format exists for every token.",
+  "transfer": "The holder license and sublicenses end on transfer as the applicable form provides. No new post-sale character-continuity grant is made.",
+  "excludedFromThisDesignation": [
+    "Standalone generic trait libraries",
+    "Other holders' assembled characters",
+    "Unrelated game code, maps, music, and animations",
+    "Third-party collaboration material without an applicable separate permission",
+    "Trademark and endorsement rights"
+  ],
+  "onChainStatus": "Website designation only; this release does not change the deployed contract or assert a license accessor."
+}

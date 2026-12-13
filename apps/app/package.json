@@ -2,9 +2,10 @@
   "name": "app",
   "version": "2.5.0",
   "private": true,
+  "license": "Apache-2.0",
   "type": "module",
   "scripts": {
-    "build": "bun scripts/prepare-images.mjs && vite build",
+    "build": "bun ../../scripts/generate-legal.mjs --check && bun scripts/prepare-images.mjs && vite build",
     "clean": "rm -rf node_modules && rm -rf .turbo && rm -rf .output && rm -rf .vite && rm -rf .app-images",
     "dev": "bun scripts/prepare-images.mjs && vite dev",
     "format": "oxfmt .",
@@ -14,13 +15,14 @@
     "test": "bun test --isolate --conditions=browser --preload ../../test/happy-dom-setup.ts --preload ../../test/solid-jsx.ts --preload ../../test/preload.ts --preload ../../test/setup.ts --pass-with-no-tests",
     "test:coverage": "bun test --isolate --conditions=browser --preload ../../test/happy-dom-setup.ts --preload ../../test/solid-jsx.ts --preload ../../test/preload.ts --preload ../../test/setup.ts --coverage --pass-with-no-tests",
     "test:watch": "bun test --watch",
-    "type-check": "bun check",
+    "type-check": "bun ../../scripts/generate-legal.mjs --check && bun check",
     "build:cloudflare": "cd ../.. && bunx turbo run cf:build --filter=app",
-    "cf:build": "bun scripts/prepare-images.mjs && vite build && bun scripts/post-build-worker.mjs",
+    "cf:build": "bun ../../scripts/generate-legal.mjs --check && bun scripts/prepare-images.mjs && vite build && bun scripts/post-build-worker.mjs",
     "deploy": "bun run build:cloudflare && cf-wrangler build && cf deploy --prebuilt"
   },
   "dependencies": {
     "@nl/contracts": "workspace:*",
+    "@nl/legal": "workspace:*",
     "@nl/ui": "workspace:*",
     "@reown/appkit": "^2.0.0",
     "@reown/appkit-adapter-wagmi": "^2.0.0",

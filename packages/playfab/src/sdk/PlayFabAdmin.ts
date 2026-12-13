@@ -1,4 +1,5 @@
 /// <reference path="./typings/PlayFabAdmin.d.ts" />
+// Adapted from PlayFab NodeSDK; Nifty League modifications. See LICENSE and README.md.
 
 import type { PlayFabError, PlayFabResponse } from '../types'
 import * as PlayFab from './PlayFab'

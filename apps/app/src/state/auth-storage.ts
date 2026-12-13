@@ -4,6 +4,11 @@ import type { AgreementAccepted, AUTH_Token, Nonce, USER_ID, UUID_Token } from '
 import { createNonce, createUUID } from '@/utils/auth'
 import { getLocalStorageStore } from '@/state/local-storage-store'
 import { purgeAuthenticatedQueries } from '@/query/app-query'
+import {
+  createTermsAcceptance,
+  isCurrentTermsAcceptance,
+  type TermsAcceptance,
+} from '@nl/legal/agreement'
 
 /**
  * A cookie mirror of the session token. localStorage is invisible to the
@@ -59,16 +64,22 @@ export const authTokenStore = getLocalStorageStore<AUTH_Token>('authentication-t
 export const uuidTokenStore = getLocalStorageStore<UUID_Token>('uuid-token', createUUID)
 export const nonceStore = getLocalStorageStore<Nonce>('nonce', createNonce)
 const userIdStore = getLocalStorageStore<USER_ID>('user_id', undefined)
-export const agreementStore = getLocalStorageStore<AgreementAccepted>(
-  'aggreement-accepted',
-  'FALSE'
+// The former unversioned flag is intentionally not migrated into acceptance of
+// new terms. This browser receipt identifies the text the user actually accepted.
+export const agreementStore = getLocalStorageStore<TermsAcceptance | undefined>(
+  'nl-terms-acceptance',
+  undefined
 )
+export const getAgreementAccepted = (): AgreementAccepted =>
+  isCurrentTermsAcceptance(agreementStore.value()) ? 'ACCEPTED' : 'FALSE'
 
 export const setAuthToken = (next: SetStateAction<AUTH_Token>): void => {
+  const previous = authTokenStore.value()
   const resolved =
     typeof next === 'function'
       ? (next as (prev: AUTH_Token) => AUTH_Token)(authTokenStore.value())
       : next
+  if (resolved !== previous) agreementStore.clear()
   authTokenStore.set(() => resolved)
   writeAuthCookie(resolved)
 }
@@ -79,7 +90,8 @@ export const setNonce = (next: SetStateAction<Nonce>): void => {
   nonceStore.set(next)
 }
 export const setAgreementAccepted = (next: SetStateAction<AgreementAccepted>): void => {
-  agreementStore.set(next)
+  const resolved = typeof next === 'function' ? next(getAgreementAccepted()) : next
+  agreementStore.set(resolved === 'ACCEPTED' ? createTermsAcceptance() : undefined)
 }
 
 export const clearAllAuth = () => {
@@ -89,6 +101,7 @@ export const clearAllAuth = () => {
   // garbage collection.
   purgeAuthenticatedQueries()
   authTokenStore.clear()
+  agreementStore.clear()
   // The user id has never had a writer; logout only clears it.
   userIdStore.clear()
   setUUIDToken(createUUID())

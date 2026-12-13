@@ -4,6 +4,7 @@ import DeferredComponent from '@nl/ui/custom/deferred-component'
 import { useMediaQuery } from '@nl/ui/hooks/useMediaQuery'
 import { cn } from '@nl/ui/utils'
 import type { JSX } from 'solid-js'
+import { LEGAL_VERSION, LEGAL_EFFECTIVE_DATE, legalDocuments } from '@nl/legal'
 
 const loadTermsOfServiceContent = () => import('./TermsOfServiceContent')
 
@@ -41,6 +42,18 @@ const TermsOfServiceDialog = (props: TermsOfServiceDialogProps) => {
         <DialogTitle class="sr-only">Terms and Conditions</DialogTitle>
         <div class="flex h-full w-full flex-col overflow-hidden">
           <h2 class="mb-5 text-center">Terms and Conditions</h2>
+          <p class="px-4 text-center text-sm text-muted-foreground">
+            Version {LEGAL_VERSION} · Effective {LEGAL_EFFECTIVE_DATE}
+            {' · '}
+            <a
+              href={legalDocuments.terms.url}
+              target="_blank"
+              rel="noopener noreferrer"
+              class="underline"
+            >
+              Read full terms<span class="sr-only"> (opens in a new tab)</span>
+            </a>
+          </p>
           <div
             class={`w-full overflow-x-hidden overflow-y-scroll ${fullScreen() ? 'h-[calc(100vh-184px)]' : 'h-(--tos-h)'}`}
             style={fullScreen() ? undefined : { '--tos-h': '65vh' }}

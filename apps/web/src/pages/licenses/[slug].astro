@@ -1,0 +1,17 @@
+---
+import { legalDocuments, type LegalDocumentId } from '@nl/legal'
+import LegalPage from '@/layouts/LegalPage.astro'
+
+export function getStaticPaths() {
+  return Object.entries(legalDocuments)
+    .filter(([, document]) => document.route.startsWith('/licenses/'))
+    .map(([id, document]) => ({
+      params: { slug: document.route.slice('/licenses/'.length) },
+      props: { id: id as LegalDocumentId },
+    }))
+}
+
+interface Props { id: LegalDocumentId }
+---
+
+<LegalPage id={Astro.props.id} />

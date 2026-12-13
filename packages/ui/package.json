@@ -2,7 +2,7 @@
   "name": "@nl/ui",
   "version": "2.2.2",
   "private": true,
-  "license": "GPL-3.0-only",
+  "license": "Apache-2.0",
   "type": "module",
   "exports": {
     "./base/*": "./src/components/base/*.tsx",

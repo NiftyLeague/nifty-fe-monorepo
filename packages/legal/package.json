@@ -1,0 +1,23 @@
+{
+  "name": "@nl/legal",
+  "version": "1.0.0",
+  "private": true,
+  "license": "Apache-2.0",
+  "type": "module",
+  "exports": {
+    ".": "./src/generated/metadata.ts",
+    "./documents": "./src/generated/documents.ts",
+    "./agreement": "./src/agreement.ts",
+    "./styles.css": "./styles.css"
+  },
+  "scripts": {
+    "generate": "bun ../../scripts/generate-legal.mjs",
+    "format": "oxfmt .",
+    "lint": "oxlint",
+    "type-check": "bun check",
+    "check:generated": "bun ../../scripts/generate-legal.mjs --check"
+  },
+  "devDependencies": {
+    "@nl/typescript-config": "workspace:*"
+  }
+}

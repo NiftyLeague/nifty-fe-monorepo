@@ -90,6 +90,10 @@
     "packages/ui": {
       "release-type": "node",
       "package-name": "@nl/ui"
+    },
+    "packages/legal": {
+      "release-type": "node",
+      "package-name": "@nl/legal"
     }
   }
 }

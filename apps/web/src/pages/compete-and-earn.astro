@@ -1,5 +1,6 @@
 ---
 import Marketing from '@/layouts/Marketing.astro'
+import ProjectStatusNotice from '@/components/ProjectStatusNotice.astro'
 import OptimizedImage from '@nl/ui/custom/optimized-image'
 import { Separator } from '@nl/ui/base/separator'
 import { cx } from '@nl/ui/class-names'
@@ -12,16 +13,17 @@ import styles from '@/styles/compete-and-earn.module.css'
 
 const metadata = {
   title: 'NFTL',
-  description: 'Compete, earn, and help govern the future of the Nifty League ecosystem.',
+  description: 'Historical NFTL features and current Nifty League project information.',
   openGraph: {
     title: 'Nifty League | NFTL',
-    description: 'Compete, earn, and help govern the future of the Nifty League ecosystem.',
+    description: 'Historical NFTL features and current Nifty League project information.',
     images: 'https://niftyleague.comhttps://cdn.niftyleague.com/media/img/compete-and-earn/splash.webp',
   },
 }
 ---
 <Marketing metadata={metadata} rootClass="compete-pg" canonical="/compete-and-earn">
   <div class="container pt-20">
+    <ProjectStatusNotice />
     <HomeTokenSection client:visible={{ rootMargin: '200px' }} />
 
     <section class="section flex flex-col-reverse md:flex-row mt-3 md:mt-5 py-5 items-center relative">
@@ -36,10 +38,10 @@ const metadata = {
           class="mb-4 w-full max-w-[28rem] h-auto"
         />
         <div class="mb-3">
-          <h2 class="heading-look-3 text-highlight-purple">HOW IT WORKS</h2>
+          <h2 class="heading-look-3 text-highlight-purple">HISTORICAL DESIGN</h2>
         </div>
         <p>
-          4–16 players pool NFTL together for a cut-throat battle. The top three finishers take
+          4–16 players pooled NFTL together for a cut-throat battle. The top three finishers took
           home earnings from the pooled pot.
         </p>
       </div>
@@ -102,7 +104,7 @@ const metadata = {
 
       <ThemeBtnGroup
         className="mt-6 xl:mt-10"
-        primary={{ href: 'https://app.niftyleague.com', title: 'PLAY NOW', external: true }}
+        primary={{ href: 'https://app.niftyleague.com', title: 'VIEW AVAILABLE GAMES', external: true }}
       />
     </section>
 

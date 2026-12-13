@@ -47,9 +47,7 @@ const BridgeForm = (props: BridgeFormProps): JSX.Element => {
 
   const [amountSelected, setAmountSelected] = createSignal<number>(0)
   const [amountInput, setAmountInput] = createSignal<string>('')
-  const [isCheckedTerm, setIsCheckedTerm] = createSignal<boolean>(
-    agreementAccepted() === 'ACCEPTED'
-  )
+  const isCheckedTerm = () => agreementAccepted() === 'ACCEPTED'
   const [amountError, setAmountError] = createSignal<string>('')
   const [bridgeAmount, setBridgeAmount] = createSignal<number>(0)
   const [openTOS, setOpenTOS] = createSignal<boolean>(false)
@@ -123,7 +121,6 @@ const BridgeForm = (props: BridgeFormProps): JSX.Element => {
     reason: 'backdropClick' | 'escapeKeyDown' | 'accepted' | 'cancel'
   ) => {
     if (reason === 'accepted') {
-      setIsCheckedTerm(true)
       setAgreementAccepted('ACCEPTED')
     }
     setOpenTOS(false)
@@ -221,12 +218,11 @@ const BridgeForm = (props: BridgeFormProps): JSX.Element => {
             <Checkbox
               checked={isCheckedTerm()}
               onCheckedChange={(checked) => {
-                setIsCheckedTerm(checked === true)
                 setAgreementAccepted(checked === true ? 'ACCEPTED' : 'FALSE')
               }}
             />
             <span class="w-full text-left text-base opacity-70">
-              I have read the
+              I agree to the
               <button
                 type="button"
                 class="mx-1 cursor-pointer font-bold text-foreground underline"

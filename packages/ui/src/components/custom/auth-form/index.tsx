@@ -62,11 +62,11 @@ function AuthContainer(props: AuthContainerProps) {
         >
           Terms of Service
         </a>
-        {' and '}
+        {'. Our '}
         <a href="https://niftyleague.com/privacy-policy" target="_blank" rel="noopener noreferrer">
           Privacy Policy
         </a>
-        .
+        {' explains how we handle personal information.'}
       </div>
     </div>
   )

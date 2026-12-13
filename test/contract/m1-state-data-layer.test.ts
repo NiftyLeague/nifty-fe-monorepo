@@ -138,14 +138,15 @@ describe('M1 state and data ownership', () => {
     expect(existsSync('apps/app/src/contexts/LocalStorageContext.tsx')).toBe(false)
     expect(existsSync('apps/app/src/hooks/useLocalStorageContext.ts')).toBe(false)
 
-    // Storage keys and value formats are the M1 rollback boundary and stay unchanged.
+    // Auth identity keys remain stable. Terms acceptance deliberately moved to
+    // a versioned receipt so the old flag cannot accept a new agreement.
     const authStorage = read('apps/app/src/state/auth-storage.ts')
     for (const key of [
       'authentication-token',
       'uuid-token',
       'nonce',
       'user_id',
-      'aggreement-accepted',
+      'nl-terms-acceptance',
     ]) {
       expect(authStorage).toContain(`'${key}'`)
     }

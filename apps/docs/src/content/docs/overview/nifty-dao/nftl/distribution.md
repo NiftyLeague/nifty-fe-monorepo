@@ -5,6 +5,8 @@ sidebar:
 headingOffset: 1
 ---
 
+> **Historical documentation:** this page records earlier allocations, vesting descriptions, and distribution decisions. It does not verify current wallet balances, governance activity, or trading liquidity. Consult [current project status](https://niftyleague.com/project-status) for present operations and limitations; historical allocations do not create a new distribution entitlement.
+
 ## Team - _30M NFTL_
 
 100M NFTL was initially allocated for a team development fund, time-locked for 6 months from [Block #13228502](https://etherscan.io/tx/0x3649b00464903b78608f8de9308aec339ecd7446f1dc2de26a9913d2d5468ecf). However, 70% of these tokens were reallocated for new VCs (below). The 30M remaining NFTL tokens have been released to the team and are held with the intent to retain some voting power in the Nifty DAO.

@@ -131,7 +131,14 @@ describe('Turbo cache environment scope', () => {
   })
 
   it('keeps local environment files scoped to the builds that consume them', () => {
-    expect(turbo.globalDependencies ?? []).toEqual(['.env'])
+    expect(turbo.globalDependencies ?? []).toEqual([
+      '.env',
+      'packages/legal/content/**',
+      'packages/legal/manifest.json',
+      'packages/legal/registers/**',
+      'packages/legal/src/**',
+      'scripts/generate-legal.mjs',
+    ])
 
     for (const task of ['api#build', 'app#build', 'docs#build', 'smashers#build', 'web#build']) {
       expect(inputsFor(task)).toEqual([

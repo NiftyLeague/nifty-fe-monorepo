@@ -1,3 +1,4 @@
+// Adapted from PlayFab NodeSDK typings. See ../LICENSE and ../README.md.
 declare namespace PlayFabCloudScriptModule {
   export interface IPlayFabCloudScript {
     settings: PlayFabModule.IPlayFabSettings

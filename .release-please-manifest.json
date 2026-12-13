@@ -9,5 +9,6 @@
   "packages/contracts": "1.0.1",
   "packages/playfab": "2.0.0",
   "packages/typescript-config": "2.0.0",
-  "packages/ui": "2.2.2"
+  "packages/ui": "2.2.2",
+  "packages/legal": "1.0.0"
 }

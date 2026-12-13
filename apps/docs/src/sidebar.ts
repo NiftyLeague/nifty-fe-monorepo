@@ -92,6 +92,8 @@ const overview: Item[] = [
 ]
 
 const guides: Item[] = [
+  { label: 'Build with Nifty League', slug: 'guides/build-with-nifty-league' },
+  { label: 'Publish a Community Game', slug: 'guides/community-games' },
   { label: 'Setup a Wallet', slug: 'guides/set-up' },
   { label: 'Connect Your Wallet', slug: 'guides/connect' },
   { label: 'Buying NFTL', slug: 'guides/buying-nftl' },
