@@ -7,7 +7,7 @@ hideTitle: true
 
 # Licensing and Creator Rights
 
-Version 1.0 · Effective December 13, 2026
+Version 1.1 · Effective December 13, 2026
 
 Build a game with Nifty League, retain the rights you hold in your original work, and publish or monetize it under the licenses for the material you use. NFT ownership is not required to use our open-source code or designated shared art.
 
@@ -15,7 +15,7 @@ Build a game with Nifty League, retain the rights you hold in your original work
 
 | Material                                                                  | Applicable terms                                                                                                                                      |
 | ------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Company-owned platform code, company game code, and starter-template code | [Apache License 2.0](https://niftyleague.com/legal/1.0/Apache-2.0.txt), subject to identified third-party components.                                                        |
+| Company-owned platform code, company game code, and starter-template code | [Apache License 2.0](https://niftyleague.com/legal/1.1/Apache-2.0.txt), subject to identified third-party components.                                                        |
 | Original community-game code                                              | The license selected in that game's record. The starter template defaults to Apache 2.0 and names the creator as rightsholder of their original work. |
 | A holder's official DEGEN character media                                 | The [DEGEN Media License and Schedule](https://niftyleague.com/licenses/degens), including the designated 2D and 3D representations.                                         |
 | Designated shared art                                                     | The exact asset entry in the [Shared Asset Register](https://niftyleague.com/licenses/shared-assets). The new designated collection uses CC BY 4.0.                          |
@@ -23,6 +23,8 @@ Build a game with Nifty League, retain the rights you hold in your original work
 | Hosting or publishing a community game through Nifty League               | The separately accepted [Community Game Publishing Agreement](https://niftyleague.com/licenses/community-games).                                                             |
 
 An asset appearing on a website, in a playable game, or in a download does not itself establish a new license. Public source visibility is also distinct from permission to reuse that source. Existing valid licenses remain available on their own terms even when a new register does not list the material.
+
+The official [NL – Public Assets](https://drive.google.com/drive/folders/1tMF4GFngcRvOufw3duoaAJk3WwnmqA6t) library is an additional source of shared game art and token-specific DEGEN media. Check the applicable register and holder schedule before reuse; public Drive access does not place every file under the same license.
 
 ## Your ownership and commercial freedom
 
@@ -50,7 +52,7 @@ A license record is a guide to operative licenses and permissions. It does not c
 
 Third-party code, fonts, libraries, middleware, music, and artwork keep their applicable terms. A repository-wide Apache notice does not overwrite those terms. Review the notices shipped with the particular repository, package, or game.
 
-The website distribution includes [UI and font notices](https://niftyleague.com/legal/1.0/third-party/ui-notices.md), the [PlayFab SDK license](https://niftyleague.com/legal/1.0/third-party/playfab-apache.txt), and the font licenses for [IBM Plex Sans](https://niftyleague.com/legal/1.0/third-party/fonts/IBM-Plex-Sans-OFL.txt), [Lilita One](https://niftyleague.com/legal/1.0/third-party/fonts/Lilita-One-OFL.txt), [Press Start 2P](https://niftyleague.com/legal/1.0/third-party/fonts/Press-Start-2P-OFL.txt), and [Roboto Mono](https://niftyleague.com/legal/1.0/third-party/fonts/Roboto-Mono-OFL.txt). Additional dependencies retain the license notices supplied with their distributions.
+The website distribution includes [UI and font notices](https://niftyleague.com/legal/1.1/third-party/ui-notices.md), the [PlayFab SDK license](https://niftyleague.com/legal/1.1/third-party/playfab-apache.txt), and the font licenses for [IBM Plex Sans](https://niftyleague.com/legal/1.1/third-party/fonts/IBM-Plex-Sans-OFL.txt), [Lilita One](https://niftyleague.com/legal/1.1/third-party/fonts/Lilita-One-OFL.txt), [Press Start 2P](https://niftyleague.com/legal/1.1/third-party/fonts/Press-Start-2P-OFL.txt), and [Roboto Mono](https://niftyleague.com/legal/1.1/third-party/fonts/Roboto-Mono-OFL.txt). Additional dependencies retain the license notices supplied with their distributions.
 
 ## Service terms and independent licenses
 

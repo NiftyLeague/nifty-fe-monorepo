@@ -1,6 +1,6 @@
 # Privacy Notice
 
-Version 1.0 · Effective December 13, 2026
+Version 1.1 · Effective December 13, 2026
 
 Nifty League Inc., a Delaware corporation, operates the company websites, account services, and games expressly covered by this notice. Contact [team@niftyleague.com](mailto:team@niftyleague.com) about personal information or a privacy request. Independent community-game operators, wallets, marketplaces, and public blockchains have their own practices.
 

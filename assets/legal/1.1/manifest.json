@@ -1,0 +1,181 @@
+{
+  "schemaVersion": 1,
+  "version": "1.1",
+  "effectiveDate": "2026-12-13",
+  "entity": {
+    "name": "Nifty League Inc.",
+    "jurisdiction": "Delaware, United States",
+    "contactEmail": "team@niftyleague.com"
+  },
+  "documents": [
+    {
+      "id": "terms",
+      "title": "Website and Platform Terms",
+      "route": "/terms-of-service",
+      "url": "https://niftyleague.com/terms-of-service",
+      "download": "https://niftyleague.com/legal/1.1/terms.md",
+      "version": "1.1",
+      "effectiveDate": "2026-12-13",
+      "sha256": "d7f44e71e870e915bb323909c15611eb19c6b159be9eb9920cf3872bf704c7bc"
+    },
+    {
+      "id": "licenses",
+      "title": "Licensing and Creator Rights",
+      "route": "/licenses",
+      "url": "https://niftyleague.com/licenses",
+      "download": "https://niftyleague.com/legal/1.1/licenses.md",
+      "version": "1.1",
+      "effectiveDate": "2026-12-13",
+      "sha256": "101219a75852bc8d28dcab945f9db78384902ceaa62b99fc15316309549331dd"
+    },
+    {
+      "id": "degen-media",
+      "title": "DEGEN Media License and Schedule",
+      "route": "/licenses/degens",
+      "url": "https://niftyleague.com/licenses/degens",
+      "download": "https://niftyleague.com/legal/1.1/degen-media.md",
+      "version": "1.1",
+      "effectiveDate": "2026-12-13",
+      "sha256": "7dd38d5bcb4d5a3e63987db371c3f25df9583ae8e21e7c2dcd881ed489575721"
+    },
+    {
+      "id": "shared-assets",
+      "title": "Shared Asset Register",
+      "route": "/licenses/shared-assets",
+      "url": "https://niftyleague.com/licenses/shared-assets",
+      "download": "https://niftyleague.com/legal/1.1/shared-assets.md",
+      "version": "1.1",
+      "effectiveDate": "2026-12-13",
+      "sha256": "aec647a957acdd8d84d14bc1407b2b2933072a59f2cadb5049fd2a1af993f776"
+    },
+    {
+      "id": "trademarks",
+      "title": "Trademark and Attribution Policy",
+      "route": "/licenses/trademarks",
+      "url": "https://niftyleague.com/licenses/trademarks",
+      "download": "https://niftyleague.com/legal/1.1/trademarks.md",
+      "version": "1.1",
+      "effectiveDate": "2026-12-13",
+      "sha256": "4684c5c2588399749645942a51362e246cef0d6e1a8a04fb4245451f2d4edbd5"
+    },
+    {
+      "id": "community-games",
+      "title": "Community Game Publishing Agreement",
+      "route": "/licenses/community-games",
+      "url": "https://niftyleague.com/licenses/community-games",
+      "download": "https://niftyleague.com/legal/1.1/community-games.md",
+      "version": "1.1",
+      "effectiveDate": "2026-12-13",
+      "sha256": "dd033d7be8bf9b93d3d03edb5f4c029c3ecbf32f8ffc7223ca5de7a869ac3d3c"
+    },
+    {
+      "id": "privacy",
+      "title": "Privacy Notice",
+      "route": "/privacy-policy",
+      "url": "https://niftyleague.com/privacy-policy",
+      "download": "https://niftyleague.com/legal/1.1/privacy.md",
+      "version": "1.1",
+      "effectiveDate": "2026-12-13",
+      "sha256": "37e2b41b2359783e57eda1153dead042d9aa98d6ec1cde619abc8212d29b67a0"
+    },
+    {
+      "id": "disclaimer",
+      "title": "Digital Assets and Service Information",
+      "route": "/disclaimer",
+      "url": "https://niftyleague.com/disclaimer",
+      "download": "https://niftyleague.com/legal/1.1/disclaimer.md",
+      "version": "1.1",
+      "effectiveDate": "2026-12-13",
+      "sha256": "54ddcf969023522fe49316c07cd2312d622850c93581c06c8109aba89e1c5dfe"
+    },
+    {
+      "id": "project-status",
+      "title": "Project Status",
+      "route": "/project-status",
+      "url": "https://niftyleague.com/project-status",
+      "download": "https://niftyleague.com/legal/1.1/project-status.md",
+      "version": "1.1",
+      "effectiveDate": "2026-12-13",
+      "sha256": "e9502f25848f53d0323a8ea297b1ef6d57c92516c68035236c3d11eaa104bc69"
+    }
+  ],
+  "licenses": {
+    "apache": {
+      "id": "Apache-2.0",
+      "url": "https://www.apache.org/licenses/LICENSE-2.0",
+      "download": "/legal/1.1/Apache-2.0.txt"
+    },
+    "sharedArt": {
+      "id": "CC-BY-4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0/legalcode.en"
+    },
+    "degen": {
+      "id": "CBE-COMMERCIAL-NO-HATE",
+      "url": "https://arweave.net/zmc1WTspIhFyVY82bwfAIcIExLFH5lUcHHUN0wXg4W8/3",
+      "sha256": "49cc92982d033313a0631d69f8abe7458a23151c952cbd10ced4669783863f16",
+      "archivedFile": "https://niftyleague.com/legal/1.1/CBE-COMMERCIAL-NO-HATE.pdf",
+      "download": "/legal/1.1/CBE-COMMERCIAL-NO-HATE.pdf"
+    }
+  },
+  "registers": {
+    "sharedAssets": "https://niftyleague.com/legal/1.1/shared-assets.json",
+    "degenMedia": "https://niftyleague.com/legal/1.1/degen-media.json"
+  },
+  "archive": {
+    "current": "/legal/1.1/manifest.json",
+    "priorSource": "https://github.com/NiftyLeague/nifty-fe-monorepo/tree/e58292058648da4d9e303fe749476356b05adc93",
+    "preserveEarlierGrants": true
+  },
+  "artifacts": [
+    {
+      "path": "Apache-2.0.txt",
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+      "bytes": 11357
+    },
+    {
+      "path": "third-party/ui-notices.md",
+      "sha256": "e33e08c4d55f4ea2674a4e145c93ed550ed28ef460f4a1269f237c3d38136099",
+      "bytes": 3225
+    },
+    {
+      "path": "third-party/playfab-apache.txt",
+      "sha256": "2c64d22338c5ba6ca74660a5129a529e81f7c67a1625da999d889752626f7a76",
+      "bytes": 11340
+    },
+    {
+      "path": "third-party/fonts/IBM-Plex-Sans-OFL.txt",
+      "sha256": "d741e57d5f865e294df801f96b7b5161a88b211df65887e4358d271c9fc5fb4f",
+      "bytes": 4362
+    },
+    {
+      "path": "third-party/fonts/Lilita-One-OFL.txt",
+      "sha256": "9c14147639ea90cfa41b0645c77b4fa642494d11696e2a9f5cd2d9b5843c1a6e",
+      "bytes": 4390
+    },
+    {
+      "path": "third-party/fonts/Press-Start-2P-OFL.txt",
+      "sha256": "172c7cfc7e60165cab231417c0bbd73809b72a8e8e1e89ac9538607c5293a780",
+      "bytes": 4413
+    },
+    {
+      "path": "third-party/fonts/Roboto-Mono-OFL.txt",
+      "sha256": "b6cab49aed2ccfb5f63d27fd252eb0226a4bc882528ba5fdcccd593883b9bf55",
+      "bytes": 4394
+    },
+    {
+      "path": "shared-assets.json",
+      "sha256": "94e2c164f0951ddc126fb3ebc0e397024c10112835205fc87689e431941ee867",
+      "bytes": 46006
+    },
+    {
+      "path": "degen-media.json",
+      "sha256": "69418e9681337ec3c92ee380f00c03134ee86046a7a8f9b638f57288bb9360fd",
+      "bytes": 6244
+    },
+    {
+      "path": "CBE-COMMERCIAL-NO-HATE.pdf",
+      "sha256": "49cc92982d033313a0631d69f8abe7458a23151c952cbd10ced4669783863f16",
+      "bytes": 165263
+    }
+  ]
+}

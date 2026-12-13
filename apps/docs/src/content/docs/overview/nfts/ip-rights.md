@@ -7,13 +7,13 @@ hideTitle: true
 
 # DEGEN Media License and Schedule
 
-Version 1.0 · Published December 13, 2026
+Version 1.1 · Published December 13, 2026
 
 Nifty League Inc. designates the official DEGEN media described here for the a16z **CBE-COMMERCIAL-NO-HATE** license: non-exclusive commercial rights with creator retention and the license's content and termination conditions.
 
 ## Exact license
 
-The operative form is available from its [permanent Arweave URI](https://arweave.net/zmc1WTspIhFyVY82bwfAIcIExLFH5lUcHHUN0wXg4W8/3) and this [archived copy](https://niftyleague.com/legal/1.0/CBE-COMMERCIAL-NO-HATE.pdf). Its SHA-256 is `49cc92982d033313a0631d69f8abe7458a23151c952cbd10ced4669783863f16`.
+The operative form is available from its [permanent Arweave URI](https://arweave.net/zmc1WTspIhFyVY82bwfAIcIExLFH5lUcHHUN0wXg4W8/3) and this [archived copy](https://niftyleague.com/legal/1.1/CBE-COMMERCIAL-NO-HATE.pdf). Its SHA-256 is `49cc92982d033313a0631d69f8abe7458a23151c952cbd10ced4669783863f16`.
 
 For this designation, **Creator** means Nifty League Inc. and **Project NFT** means a lawful DEGEN in the collection below. The full form supplies the grant and conditions. This page identifies the project and media; its short explanations do not replace the license text.
 
@@ -27,13 +27,13 @@ This exact public designation and the additional-media clarification take effect
 | Network                                    | Ethereum mainnet, chain ID 1                        |
 | Contract                                   | `0x986aea67c7d6a15036e18678065eb663fc5be883`        |
 | Rightsholder and licensor for this release | Nifty League Inc.                                   |
-| Machine-readable scope                     | [DEGEN Media Schedule](https://niftyleague.com/legal/1.0/degen-media.json) |
+| Machine-readable scope                     | [DEGEN Media Schedule](https://niftyleague.com/legal/1.1/degen-media.json) |
 
 Only actual tokens in that collection qualify. A matching number on another contract, a copied image, or a wallet connection alone does not establish lawful ownership. This website designation does not modify the deployed token contract or claim that it exposes an on-chain license accessor.
 
 ## Covered 2D and 3D representations
 
-For each lawful DEGEN, the license covers the official character image linked to that token and the designated official counterpart supplied by Nifty League for the same token identifier. The schedule identifies these company delivery patterns:
+For each lawful DEGEN, the license covers all official company-owned character representations specifically identifiable to the same token, in original editable or exported formats, subject to the boundaries below. The schedule identifies these company delivery patterns:
 
 - Official 2D character image: `https://cdn.niftyleague.com/degens/images/bg/md/{tokenId}.webp`.
 - Official assembled run-cycle sprite: `https://cdn.niftyleague.com/degens/animated/retro/{tokenId}.webp`, where supplied for that token.
@@ -44,6 +44,12 @@ The additional 3D grant includes the company-owned character geometry, character
 To the extent these specifically designated representations were not already included in an earlier valid grant, Nifty League offers them to the lawful holder on the terms of the identified DEGEN license. This clarification does not narrow an earlier valid license.
 
 The grant does not automatically include a standalone generic trait catalog, unrelated characters, other holders' assembled DEGENs, arbitrary game animations, maps, music, middleware, third-party collaboration material, or company branding. Shared components can appear in several characters; one holder does not acquire exclusive copyright in a generic hat, weapon, body, or animation. A separately identified third-party component requires its own applicable permission.
+
+The official [NL – Public Assets](https://drive.google.com/drive/folders/1tMF4GFngcRvOufw3duoaAJk3WwnmqA6t) library also contains token-specific DEGEN images and source material. This designation includes official assembled Nifty Smashers sprite sheets, individual frames, poses, attacks, and animations contained in those sheets; directional sprites; static artwork with or without backgrounds; raster and vector representations; GIFs and video renders; and character-specific layered or editable source files. It also includes token-specific 3D meshes, geometry, materials, textures, rigs, and supplied animations. A format or file extension does not limit the grant where the material is an official representation of that token and Nifty League controls the relevant rights.
+
+The [numbered Smashers sprite-sheet folder](https://drive.google.com/drive/folders/1mZIX2Vkze7_pjpnWKABvgYtyuwAnsJ4D) and [sprite-sheets.zip archive](https://drive.google.com/file/d/1RfAkkYiSd3X_5iqMT7bLKQ1y_jICySvL/view) are designated sources. The holder may extract, adapt, and use the sheets and animations for their own DEGEN under the existing holder license. Archive availability does not license other holders' characters or the collection as a whole.
+
+Shared traits, textures, rigs, and animations may be used and adapted as incorporated into the covered character. This does not provide a separate license to distribute standalone generic component libraries, recreate other holders' characters, or use third-party material beyond its applicable permission. The same license, commercial rights, attribution, transfer, and termination conditions apply to every covered format.
 
 ## Ownership and commercial use
 

@@ -1,6 +1,6 @@
 # Digital Assets and Service Information
 
-Version 1.0 · Effective December 13, 2026
+Version 1.1 · Effective December 13, 2026
 
 Nifty League is transitioning toward an open-source platform for community games. Read [Project Status](/project-status) for the current description of maintenance and governance, and the [Licenses page](/licenses) for permissions to use code and artwork.
 

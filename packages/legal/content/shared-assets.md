@@ -1,10 +1,12 @@
 # Shared Asset Register
 
-Version 1.0 · Effective December 13, 2026
+Version 1.1 · Effective December 13, 2026
 
-Nifty League Inc. releases the exact shared-art versions identified as **CC-BY-4.0** in the [machine-readable register](/legal/1.0/shared-assets.json) under the unmodified [Creative Commons Attribution 4.0 International license](https://creativecommons.org/licenses/by/4.0/legalcode.en).
+Nifty League Inc. releases the exact shared-art versions identified as **CC-BY-4.0** in the [machine-readable register](/legal/1.1/shared-assets.json) under the unmodified [Creative Commons Attribution 4.0 International license](https://creativecommons.org/licenses/by/4.0/legalcode.en).
 
-The register identifies the file, source URL, content hash, attribution, scope, and license. The initial release covers designated original 2D stage backgrounds and the listed Companion and Citadel Key artwork. It does not grant every file in a game, every similarly named object, or everything under a CDN directory.
+The register identifies the file, source URL, content hash, attribution, scope, and license. Version 1.1 adds selected legacy Smashers stage backgrounds (animated GIF and static PNG versions) and flying burger, milkshake, chilli, and fries pickups to the existing stage, Companion, and Citadel Key entries. It does not grant every file in a game, every similarly named object, or everything under a CDN or Drive directory.
+
+The official [NL – Public Assets](https://drive.google.com/drive/folders/1tMF4GFngcRvOufw3duoaAJk3WwnmqA6t) library is an additional source for registered artwork. The register identifies Drive files by file ID and SHA-256, not merely by folder or display name. A shortcut, new upload, or revised file does not automatically inherit a grant.
 
 ## What the release permits
 
@@ -26,6 +28,6 @@ The shared-art grant covers the identified artwork. Companion and Citadel Key me
 
 DEGEN media retains the separate [holder license](/licenses/degens). Unlisted character traits, animations, 3D source libraries, third-party assets, music, fonts, collaboration IP, and company logos are not added to this release. Names and marks remain subject to the [Trademark and Attribution Policy](/licenses/trademarks) and applicable law.
 
-The word “burger,” a stage name, or an item's appearance is not enough to identify the same file. Pickup sprites and other unlisted artwork need an exact source/version and applicable permission before being treated as part of this CC BY release. Send the file or URL to [team@niftyleague.com](mailto:team@niftyleague.com) when an entry is missing.
+The word “burger,” a stage name, or an item's appearance is not enough to identify the same file. Registered pickups are covered; unlisted variants and other artwork need an exact source/version and applicable permission before being treated as part of this CC BY release. Send the file or URL to [team@niftyleague.com](mailto:team@niftyleague.com) when an entry is missing.
 
 Existing valid Apache or other asset grants remain available on their own terms. The new register does not revoke those grants or add restrictions to previously licensed copies. An asset with several valid licenses can be used under an applicable license that permits the intended use.
