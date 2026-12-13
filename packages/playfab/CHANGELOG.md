@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.1.0](https://github.com/NiftyLeague/nifty-fe-monorepo/compare/playfab-v2.0.0...playfab-v2.1.0) (2026-12-13)
+
+
+### Features
+
+* unify licensing, legal terms, and creator rights ([#2050](https://github.com/NiftyLeague/nifty-fe-monorepo/issues/2050)) ([4a1f7cd](https://github.com/NiftyLeague/nifty-fe-monorepo/commit/4a1f7cda6249954511fbbe6152dd8a7c49e0dc8b)), closes [#2049](https://github.com/NiftyLeague/nifty-fe-monorepo/issues/2049)
+
 ## [2.0.0](https://github.com/NiftyLeague/nifty-fe-monorepo/compare/playfab-v1.0.8...playfab-v2.0.0) (2026-09-21)
 
 
