@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 1,
+  "version": "1.1",
+  "designationEffectiveDate": "2026-12-13",
+  "licensor": "Nifty League Inc.",
+  "collection": {
+    "name": "Nifty League DEGENs",
+    "chainId": 1,
+    "network": "Ethereum mainnet",
+    "contract": "0x986aea67c7d6a15036e18678065eb663fc5be883",
+    "eligibility": "Lawful ownership of an actual issued token in this collection; another contract or a file URL alone does not establish eligibility."
+  },
+  "license": {
+    "id": "CBE-COMMERCIAL-NO-HATE",
+    "url": "https://arweave.net/zmc1WTspIhFyVY82bwfAIcIExLFH5lUcHHUN0wXg4W8/3",
+    "sha256": "49cc92982d033313a0631d69f8abe7458a23151c952cbd10ced4669783863f16",
+    "archivedFile": "licenses/CBE-COMMERCIAL-NO-HATE.pdf",
+    "download": "/legal/1.1/CBE-COMMERCIAL-NO-HATE.pdf"
+  },
+  "historicalTreatment": "Prospective exact-form designation and additional-media clarification. Earlier category selection is documented, but this record does not assert an exact historical form or adoption date. Preserve earlier valid grants.",
+  "formats": [
+    {
+      "id": "official-2d",
+      "kind": "2d-image",
+      "urlPattern": "https://cdn.niftyleague.com/degens/images/bg/md/{tokenId}.webp",
+      "scope": "Official assembled 2D character representation linked to the same collection token."
+    },
+    {
+      "id": "official-run-cycle",
+      "kind": "assembled-sprite",
+      "urlPattern": "https://cdn.niftyleague.com/degens/animated/retro/{tokenId}.webp",
+      "scope": "Official assembled run-cycle sprite supplied for the same collection token, where available."
+    },
+    {
+      "id": "official-3d",
+      "kind": "3d-counterpart",
+      "urlPattern": "https://cdn.niftyleague.com/degens/boxed/{tokenId}.glb",
+      "scope": "Company-owned character geometry, character textures, rig, and included animations supplied as that token's designated counterpart. No separate right to company branding or unrelated packaging marks."
+    },
+    {
+      "id": "official-drive-smashers-sheets",
+      "kind": "assembled-sprite-sheet",
+      "sourceUrl": "https://drive.google.com/drive/folders/1mZIX2Vkze7_pjpnWKABvgYtyuwAnsJ4D",
+      "scope": "Official Nifty Smashers numbered PNG sprite sheets for the same token, including the character poses, attacks, effects and animations contained in that token's assembled sheet, to the extent company-owned. A numeric name must correspond to the actual token."
+    },
+    {
+      "id": "official-drive-smashers-archive",
+      "kind": "archive",
+      "sourceUrl": "https://drive.google.com/file/d/1RfAkkYiSd3X_5iqMT7bLKQ1y_jICySvL/view",
+      "sha256": "90abf198b056d0abe6bad0fb3c0a313661dacbede6281468efd4b18e8566b99f",
+      "bytes": 1233675467,
+      "scope": "Only members identifiable as the holder's own official DEGEN; no grant to all archive members or unrelated materials. Archive contents not independently enumerated."
+    },
+    {
+      "id": "official-drive-assembled-images",
+      "kind": "2d-image-collection",
+      "sourceUrl": "https://drive.google.com/drive/folders/1JqDe6hiifXeF2pkKtEe5vAJkFCmkHDRD",
+      "scope": "Official assembled token images, including transparent and background variants, for the same lawful token."
+    },
+    {
+      "id": "official-drive-image-archive",
+      "kind": "archive",
+      "sourceUrl": "https://drive.google.com/file/d/1zVd_J7YY3q3n42kmnGFliEiHnmPqLc7u/view",
+      "sha256": "35b5ecb63bca93d1d31bdd4f635256d6a73931d7c37f3f5c656030640f44c933",
+      "bytes": 602913414,
+      "scope": "Only the identified holder's official token image and variants; no license to the full collection."
+    },
+    {
+      "id": "official-token-specific-source-media",
+      "kind": "source-and-exported-media",
+      "sourceUrl": "https://drive.google.com/drive/folders/1eDuFeXpfXlirN5DP6wGwWkbnBz0ndx5w",
+      "scope": "All company-owned official representations specifically identifiable to the same lawful token, in original editable or exported formats: raster/vector art, layered character-specific source, assembled sprites and sheets, directional animations, GIF/video renders, 3D meshes, textures, materials, rigs and character animations. Does not independently license generic trait libraries, reusable animation libraries, other tokens, third-party components or branding. Shared components may be used as incorporated in the covered character and adapted under the holder license, not as standalone reusable catalogs."
+    }
+  ],
+  "sourceEvidence": [
+    {
+      "path": "apps/web/src/constants/degen-assets.ts",
+      "commit": "e58292058648da4d9e303fe749476356b05adc93"
+    },
+    {
+      "path": "apps/web/src/runtime/GltfClient.tsx",
+      "commit": "e58292058648da4d9e303fe749476356b05adc93"
+    },
+    {
+      "path": "apps/web/src/app/(special-routes)/gltf/[tokenId]/components/ModelView.tsx",
+      "commit": "e58292058648da4d9e303fe749476356b05adc93"
+    },
+    {
+      "path": "apps/api/src/constants/metadata/degens.ts",
+      "commit": "e58292058648da4d9e303fe749476356b05adc93"
+    }
+  ],
+  "fileVersionRecording": "For a distributed game, record the actual token identifier, downloaded source URL, file SHA-256, retrieval date, and included component notices. URL patterns are scope identifiers, not per-file hashes or a promise that every format exists for every token. For Drive files record the file ID, source URL, token ID, archive member path if applicable, and file hash. Archive hashes identify the archive, not individual members.",
+  "transfer": "The holder license and sublicenses end on transfer as the applicable form provides. No new post-sale character-continuity grant is made.",
+  "excludedFromThisDesignation": [
+    "Standalone generic trait, component and animation libraries, except as incorporated into the covered token-specific representation",
+    "Other holders' assembled characters",
+    "Unrelated game code, maps, music, and animations",
+    "Third-party collaboration material without an applicable separate permission",
+    "Trademark and endorsement rights"
+  ],
+  "onChainStatus": "Website designation only; this release does not change the deployed contract or assert a license accessor.",
+  "publicAssetLibrary": "https://drive.google.com/drive/folders/1tMF4GFngcRvOufw3duoaAJk3WwnmqA6t"
+}

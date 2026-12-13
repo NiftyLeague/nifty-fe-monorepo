@@ -1,6 +1,6 @@
 # Website and Platform Terms
 
-Version 1.0 · Published December 13, 2026
+Version 1.1 · Published December 13, 2026
 
 These Terms apply to acceptance on or after December 13, 2026. They do not backdate a new agreement or remove rights arising before acceptance. Existing material licenses retain their own effective dates and conditions.
 

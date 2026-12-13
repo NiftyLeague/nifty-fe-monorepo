@@ -7,7 +7,7 @@ hideTitle: true
 
 # Community Game Publishing Agreement
 
-Version 1.0 · Effective December 13, 2026
+Version 1.1 · Effective December 13, 2026
 
 This agreement applies only when a creator deliberately submits an identified game and Nifty League accepts the publishing modes recorded for it. Merely browsing a repository or granting repository access is not acceptance of every publishing mode.
 

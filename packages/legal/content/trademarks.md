@@ -1,6 +1,6 @@
 # Trademark and Attribution Policy
 
-Version 1.0 · Effective December 13, 2026
+Version 1.1 · Effective December 13, 2026
 
 You may use Nifty League, Nifty World, DEGENs, Nifty Smashers, and the relevant product names in plain text when reasonably necessary to identify the material you used, state compatibility, give accurate credit, or describe an independent community project.
 
