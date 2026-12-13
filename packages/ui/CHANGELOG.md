@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.3.0](https://github.com/NiftyLeague/nifty-fe-monorepo/compare/ui-v2.2.2...ui-v2.3.0) (2026-12-13)
+
+
+### Features
+
+* unify licensing, legal terms, and creator rights ([#2050](https://github.com/NiftyLeague/nifty-fe-monorepo/issues/2050)) ([4a1f7cd](https://github.com/NiftyLeague/nifty-fe-monorepo/commit/4a1f7cda6249954511fbbe6152dd8a7c49e0dc8b)), closes [#2049](https://github.com/NiftyLeague/nifty-fe-monorepo/issues/2049)
+
 ## [2.2.2](https://github.com/NiftyLeague/nifty-fe-monorepo/compare/ui-v2.2.1...ui-v2.2.2) (2026-09-24)
 
 
