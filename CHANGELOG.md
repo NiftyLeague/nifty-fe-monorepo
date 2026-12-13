@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.7.0](https://github.com/NiftyLeague/nifty-fe-monorepo/compare/nifty-fe-monorepo-v2.6.0...nifty-fe-monorepo-v2.7.0) (2026-12-13)
+
+
+### Features
+
+* **legal:** expand public Drive asset and DEGEN media licensing ([#2053](https://github.com/NiftyLeague/nifty-fe-monorepo/issues/2053)) ([8ac333a](https://github.com/NiftyLeague/nifty-fe-monorepo/commit/8ac333abe1302a8a0aab0014276877f761656e27))
+
 ## [2.6.0](https://github.com/NiftyLeague/nifty-fe-monorepo/compare/nifty-fe-monorepo-v2.5.2...nifty-fe-monorepo-v2.6.0) (2026-12-13)
 
 

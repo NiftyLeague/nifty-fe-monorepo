@@ -106,7 +106,7 @@
     },
     "apps/docs": {
       "name": "docs",
-      "version": "2.5.0",
+      "version": "2.6.0",
       "dependencies": {
         "@astrojs/markdown-satteri": "^0.4.10",
         "@astrojs/solid-js": "^7.1.6",
@@ -211,7 +211,7 @@
     },
     "packages/legal": {
       "name": "@nl/legal",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "devDependencies": {
         "@nl/typescript-config": "workspace:*",
       },
